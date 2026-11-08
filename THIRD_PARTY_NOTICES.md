@@ -2,7 +2,7 @@
 
 ## Laufzeitbibliotheken
 
-- [Vue](https://github.com/vuejs/core) 3.5.39, MIT-Lizenz
+- [Vue](https://github.com/vuejs/core) 3.5.45, MIT-Lizenz
 
 Der vollständige Lizenztext liegt dem Paket bei (`node_modules/vue/LICENSE`).
 
